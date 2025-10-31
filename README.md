@@ -1,9 +1,10 @@
-# Tarnish
+# Tarnish Client (214)
 
-##### Current Data: 214
-##### Launcher Setup Help: https://discord.gg/tarnish
+**Server:** https://github.com/RspsRevo/tarnish-server
+**Cache:** https://mega.nz/file/W0p31KAb#gY1LYDLslYfpbOGTaU35G_5PUtNyzqnXJvT7kuR_7IA
+**Map Editor:** https://github.com/RspsRevo/RSPSi-tarnish
 
-# Credits
+#### Credits
 1. [Settings](https://www.rune-server.ee/members/Settings/)
 2. [Jack](https://rune-server.org/members/Jack/)
 3. [Zion](https://www.rune-server.ee/members/Zion/)
